@@ -12,3 +12,24 @@ def mostrar_menu():
         "========================================\n"
         "Seleccione una opción: "
     )
+
+while True:
+    mostrar_menu()
+    try:
+        opcion=int(input("\n ingrese una opcion: "))
+        if opcion < 1 or opcion > 4:
+            raise ValueError
+        else:
+            match opcion:
+                case 1:
+                    pass
+                case 2:
+                    pass
+                case 3:
+                    pass
+                case 4:
+                    print("\nvuelve pronto")
+                    break
+                
+    except ValueError:
+        print("\n valor ingresado es invalido")
