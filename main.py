@@ -3,7 +3,7 @@
 def mostrar_menu():
     print(
         "========================================\n"
-        "   MIBOLSILLO - FONDO DE EMPLEADOS UNIDOS\n"
+        "   MIBOLSILLO - CONTROL DE GASTOS\n"
         "========================================\n"
         "1. Registrar gasto\n"
         "2. Listar gastos\n"
@@ -29,6 +29,23 @@ def registrar_gasto():
     gastos.append(gasto)
     print("Gasto registrado correctamente.")
 
+def listar_gastos():
+    if not gastos:
+        print("No hay gastos registrados.")
+        return
+
+    print("\nGastos registrados:")
+    for numero, gasto in enumerate(gastos, start=1):
+        print(
+            f"{numero}. {gasto['descripcion']} | "
+            f"{gasto['categoria']} | ${gasto['valor']:,.2f}"
+        )
+
+def mostrar_total():
+    total = sum(gasto["valor"] for gasto in gastos)
+    print(f"\nGastos registrados: {len(gastos)}")
+    print(f"Total gastado: ${total:,.2f}")
+
 
 while True:
     mostrar_menu()
@@ -41,9 +58,9 @@ while True:
                 case 1:
                     registrar_gasto()
                 case 2:
-                    pass
+                    listar_gastos()
                 case 3:
-                    pass
+                    mostrar_total()
                 case 4:
                     print("\nvuelve pronto")
                     break
