@@ -13,6 +13,9 @@ def mostrar_menu():
         "Seleccione una opción: "
     )
 
+# Lista compartida por las funcionalidades del programa.
+gastos = []
+
 def registrar_gasto():
     descripcion = input("Ingrese la descripcion del gasto: ").strip()
     categoria = input("Ingrese la categoria del gasto: ").strip()
