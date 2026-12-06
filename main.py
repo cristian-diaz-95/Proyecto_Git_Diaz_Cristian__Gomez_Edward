@@ -3,7 +3,7 @@
 def mostrar_menu():
     print(
         "========================================\n"
-        "   MIBOLSILLO - FONDO DE EMPLEADOS UNIDOS\n"
+        "   MIBOLSILLO - CONTROL DE GASTOS\n"
         "========================================\n"
         "1. Registrar gasto\n"
         "2. Listar gastos\n"
