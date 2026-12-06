@@ -3,7 +3,7 @@
 def mostrar_menu():
     print(
         "========================================\n"
-        "   MIBOLSILLO - FONDO DE EMPLEADOS UNIDOS\n"
+        "   MIBOLSILLO - MI PRESUPUESTO\n"
         "========================================\n"
         "1. Registrar gasto\n"
         "2. Listar gastos\n"
@@ -19,7 +19,15 @@ gastos = []
 def registrar_gasto():
     descripcion = input("Ingrese la descripcion del gasto: ").strip()
     categoria = input("Ingrese la categoria del gasto: ").strip()
-    valor = float(input("Ingrese el valor del gasto: "))
+
+    while True:
+        try:
+            valor = float(input("Ingrese el valor del gasto: "))
+            if valor <= 0:
+                raise ValueError
+            break
+        except ValueError:
+            print("El valor debe ser un numero mayor que cero.")
 
     gasto = {
         "descripcion": descripcion,
