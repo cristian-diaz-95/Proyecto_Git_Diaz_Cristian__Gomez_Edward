@@ -13,6 +13,23 @@ def mostrar_menu():
         "Seleccione una opción: "
     )
 
+# Lista compartida por las funcionalidades del programa.
+gastos = []
+
+def registrar_gasto():
+    descripcion = input("Ingrese la descripcion del gasto: ").strip()
+    categoria = input("Ingrese la categoria del gasto: ").strip()
+    valor = float(input("Ingrese el valor del gasto: "))
+
+    gasto = {
+        "descripcion": descripcion,
+        "categoria": categoria,
+        "valor": valor,
+    }
+    gastos.append(gasto)
+    print("Gasto registrado correctamente.")
+
+
 while True:
     mostrar_menu()
     try:
@@ -22,7 +39,7 @@ while True:
         else:
             match opcion:
                 case 1:
-                    pass
+                    registrar_gasto()
                 case 2:
                     pass
                 case 3:
