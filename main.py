@@ -41,6 +41,11 @@ def listar_gastos():
             f"{gasto['categoria']} | ${gasto['valor']:,.2f}"
         )
 
+def mostrar_total():
+    total = sum(gasto["valor"] for gasto in gastos)
+    print(f"\nGastos registrados: {len(gastos)}")
+    print(f"Total gastado: ${total:,.2f}")
+
 
 while True:
     mostrar_menu()
@@ -55,7 +60,7 @@ while True:
                 case 2:
                     listar_gastos()
                 case 3:
-                    pass
+                    mostrar_total()
                 case 4:
                     print("\nvuelve pronto")
                     break
