@@ -29,6 +29,18 @@ def registrar_gasto():
     gastos.append(gasto)
     print("Gasto registrado correctamente.")
 
+def listar_gastos():
+    if not gastos:
+        print("No hay gastos registrados.")
+        return
+
+    print("\nGastos registrados:")
+    for numero, gasto in enumerate(gastos, start=1):
+        print(
+            f"{numero}. {gasto['descripcion']} | "
+            f"{gasto['categoria']} | ${gasto['valor']:,.2f}"
+        )
+
 
 while True:
     mostrar_menu()
@@ -41,7 +53,7 @@ while True:
                 case 1:
                     registrar_gasto()
                 case 2:
-                    pass
+                    listar_gastos()
                 case 3:
                     pass
                 case 4:
