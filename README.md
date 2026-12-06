@@ -59,13 +59,26 @@ git config --global user.email "correo del integrante"
 - `feature/listar-total`: listado y cálculo del total.
 - `fix/validar-valor`: validación de valores positivos.
 
-Las ramas se fusionaron a `main` mediante `git merge --no-ff`. Las ramas remotas se conservaron durante la revisión para que el flujo sea verificable; después de la sustentación pueden eliminarse con:
+Las ramas se fusionaron a `main` mediante `git merge --no-ff`. Se conservaron durante la revisión para verificar el flujo y después se eliminaron del remoto conforme a la rúbrica:
 
 ```bash
 git push origin --delete feature/registrar-gasto
 git push origin --delete feature/listar-total
 git push origin --delete fix/validar-valor
 ```
+
+Las ramas ya fueron fusionadas a `main` y se eliminaron del remoto después de verificar las evidencias. Los commits permanecen en el historial del proyecto.
+
+## Capturas de evidencia
+
+Las capturas se tomaron desde Visual Studio Code con Lightshot y muestran únicamente las evidencias solicitadas:
+
+1. **Clonado del repositorio:** ![Clonado](evidence_git/01-clone.png)
+2. **Push:** ![Push](evidence_git/02-push.png)
+3. **Pull:** ![Pull](evidence_git/03-pull.png)
+4. **Merge:** ![Merge](evidence_git/04-merge.png)
+5. **Conflicto y resolución:** ![Conflicto](evidence_git/05-conflicto.png)
+6. **Revert:** ![Revert](evidence_git/06-revert.png)
 
 ## Conflicto de merge
 
@@ -80,8 +93,8 @@ Se eligió **Current Change**, conservando `MIBOLSILLO - CONTROL DE GASTOS`, por
 
 Evidencia del conflicto y su resolución:
 
-- [Rama feature/listar-total](https://github.com/cristian-diaz-95/Proyecto_Git_Diaz_Cristian__Gomez_Edward/tree/feature/listar-total)
-- [Rama fix/validar-valor](https://github.com/cristian-diaz-95/Proyecto_Git_Diaz_Cristian__Gomez_Edward/tree/fix/validar-valor)
+- [Commit de feature/listar-total](https://github.com/cristian-diaz-95/Proyecto_Git_Diaz_Cristian__Gomez_Edward/commit/27f8682)
+- [Commit de fix/validar-valor](https://github.com/cristian-diaz-95/Proyecto_Git_Diaz_Cristian__Gomez_Edward/commit/9981eef)
 - [Merge de Listar y Total](https://github.com/cristian-diaz-95/Proyecto_Git_Diaz_Cristian__Gomez_Edward/commit/70a2443)
 - [Resolución del conflicto](https://github.com/cristian-diaz-95/Proyecto_Git_Diaz_Cristian__Gomez_Edward/commit/bddbd1b)
 
