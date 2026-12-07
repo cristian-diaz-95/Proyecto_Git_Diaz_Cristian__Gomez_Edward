@@ -52,6 +52,17 @@ git config --global user.name "Nombre del integrante"
 git config --global user.email "correo del integrante"
 ```
 
+## Repositorio Local y Remoto
+
+El proyecto se inicializó localmente desde cero, se vinculó al repositorio remoto público en GitHub y se publicó en la rama principal `main`:
+
+```bash
+git init
+git branch -M main
+git remote add origin [https://github.com/cristian-diaz-95/Proyecto_Git_Diaz_Cristian__Gomez_Edward.git](https://github.com/cristian-diaz-95/Proyecto_Git_Diaz_Cristian__Gomez_Edward.git)
+git push -u origin main
+```
+
 ## Ramas utilizadas
 
 - `main`: versión integrada y estable.
@@ -79,6 +90,12 @@ Las capturas se tomaron desde Visual Studio Code con Lightshot y muestran única
 4. **Merge:** ![Merge](evidence_git/04-merge.png)
 5. **Conflicto y resolución:** ![Conflicto](evidence_git/05-conflicto.png)
 6. **Revert:** ![Revert](evidence_git/06-revert.png)
+7. **Configurar usuario:** ![Configurar usuario](<evidence_git/07-Configurar usuario.jfif>)
+8. **Comprobar configuración:** ![Comprobar configuración](<evidence_git/08- Comprobar la configuracion fue ...jfif>)
+9. **Crear repositorio local:** ![Crear repositorio local](<evidence_git/09-Crear repositorio local.jfif>)
+10. **Crear `.gitignore`:** ![Crear gitignore](<evidence_git/10-Crear gitignore.jfif>)
+11. **Configurar repositorio remoto:** ![Configurar repositorio remoto](<evidence_git/11-Configurar repositorio remoto.jfif>)
+12. **Crear rama:** ![Crear rama](<evidence_git/12-Crear rama.jfif>)
 
 ## Conflicto de merge
 
