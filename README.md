@@ -59,7 +59,7 @@ El proyecto se inicializó localmente desde cero, se vinculó al repositorio rem
 ```bash
 git init
 git branch -M main
-git remote add origin [https://github.com/cristian-diaz-95/Proyecto_Git_Diaz_Cristian__Gomez_Edward.git](https://github.com/cristian-diaz-95/Proyecto_Git_Diaz_Cristian__Gomez_Edward.git)
+git remote add origin https://github.com/cristian-diaz-95/Proyecto_Git_Diaz_Cristian__Gomez_Edward.git
 git push -u origin main
 ```
 
